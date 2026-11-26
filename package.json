@@ -2,7 +2,7 @@
 	"name": "beneficial-phase",
 	"type": "module",
 	"version": "0.0.1",
-	"packageManager": "bun@1.4.0",
+	"packageManager": "bun@1.4.5",
 	"engines": {
 		"bun": ">=1.2.0"
 	},
